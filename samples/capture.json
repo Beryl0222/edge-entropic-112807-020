@@ -67,6 +67,16 @@
       "backward",
       1,
       "grad"
+    ],
+    [
+      "replace-caps",
+      1,
+      3,
+      "cap_floor"
+    ],
+    [
+      "forward",
+      3
     ]
   ],
   "stable_owner": [
@@ -103,5 +113,23 @@
     "q_large",
     "visible",
     "grad"
-  ]
+  ],
+  "cap_floor": {
+    "S": [
+      0.42,
+      0.55
+    ],
+    "T": [
+      0.38,
+      0.48
+    ],
+    "U": [
+      0.25,
+      0.4
+    ],
+    "V": [
+      0.08,
+      0.39
+    ]
+  }
 }
