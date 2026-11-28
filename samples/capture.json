@@ -1,0 +1,80 @@
+{
+  "ownership": {
+    "1": [
+      "S",
+      "S",
+      "T",
+      "T",
+      "U",
+      "U",
+      "V"
+    ],
+    "2": [
+      "S",
+      "S",
+      "T",
+      "T",
+      "U",
+      "V",
+      "V"
+    ]
+  },
+  "caps": {
+    "S": [
+      0.28,
+      0.5
+    ],
+    "T": [
+      0.05,
+      0.35
+    ],
+    "U": [
+      0.1,
+      0.33
+    ],
+    "V": [
+      0.08,
+      0.39
+    ]
+  },
+  "block_keys": 2,
+  "workspace_bytes": 728,
+  "differentiability_margin": 5e-05,
+  "events": [
+    [
+      "forward",
+      1
+    ],
+    [
+      "attribute",
+      1
+    ],
+    [
+      "replace-owner",
+      2
+    ],
+    [
+      "forward",
+      2
+    ],
+    [
+      "exclude",
+      2,
+      0,
+      5
+    ],
+    [
+      "backward",
+      1,
+      "grad"
+    ]
+  ],
+  "tensors": [
+    "q",
+    "k",
+    "v",
+    "q_large",
+    "visible",
+    "grad"
+  ]
+}
